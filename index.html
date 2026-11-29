@@ -20,7 +20,7 @@
       --accent: #58a6ff;
       --accent-2: #7ee787;
       --accent-3: #d2a8ff;
-      --shadow: 0 6px 24px rgba(0,0,0,0.35);
+      --shadow: 0 10px 30px rgba(0,0,0,0.30);
       --radius: 14px;
     }
 
@@ -48,7 +48,7 @@
       letter-spacing: 0.01em;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -71,7 +71,7 @@
       position: sticky;
       top: 0;
       height: 100vh;
-      padding: 2.5rem 2rem;
+      padding: 2.75rem 2.25rem;
       border-right: 1px solid var(--border);
       background: linear-gradient(180deg, var(--bg-elev) 0%, var(--bg) 100%);
       display: flex;
@@ -118,7 +118,7 @@
       letter-spacing: 0.02em;
       color: var(--bg);
       box-shadow: var(--shadow);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
       animation: float 6s ease-in-out infinite;
     }
 
@@ -131,7 +131,7 @@
       font-weight: 700;
       font-size: 1.9rem;
       margin: 0 0 0.4rem;
-      letter-spacing: 0.01em;
+      letter-spacing: -0.015em;
       line-height: 1.15;
     }
     .sidebar .role {
@@ -218,9 +218,9 @@
 
     h2 {
       font-weight: 700;
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       margin: 0 0 1.25rem;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       display: flex;
       align-items: center;
@@ -235,7 +235,7 @@
     }
 
     p { margin: 0 0 1rem; color: var(--text); }
-    .lead { font-size: 1.05rem; color: var(--text-dim); }
+    .lead { font-size: 1.05rem; color: var(--text-dim); line-height: 1.7; }
 
     /* TIMELINE */
     .timeline {
@@ -272,7 +272,7 @@
       font-size: 0.8rem;
       color: var(--text-dim);
       font-weight: 600;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
     }
     .job h3 {
@@ -344,6 +344,7 @@
     .skill-card:hover {
       border-color: var(--accent);
       transform: translateY(-2px);
+      box-shadow: var(--shadow);
     }
     .skill-card h3 {
       margin: 0 0 0.55rem;
@@ -396,7 +397,8 @@
     }
     .project-card:hover {
       border-color: var(--accent);
-      transform: translateY(-3px);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
     }
     .project-card:hover::before { opacity: 1; }
 
@@ -942,7 +944,7 @@
     </main>
   </div>
 
-  <footer style="text-align:center;padding:1.5rem;font-size:0.85rem;color:var(--text-muted,#888);">
+  <footer style="text-align:center;padding:1.5rem;font-size:0.85rem;color:var(--text-dim);">
     &copy; 2026 Harry Foster
   </footer>
 
